@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esha & Subhan | Wedding Invitation</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <canvas id="fireworks"></canvas>
+
+  <audio id="weddingMusic" loop>
+    <source src="music/music.MP4" type="audio/mp4">
+  </audio>
+
+  <button id="musicButton" class="music-button" onclick="toggleMusic()">
+    ♫ Music
+  </button>
+
+  <main>
+
+    <!-- SLIDE 1: OPENING -->
+    <section class="page opening active" id="opening">
+
+      <div class="floral floral-top"></div>
+      <div class="floral floral-bottom"></div>
+
+      <div class="opening-content">
+
+        <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
+
+        <div class="ornament">✧ ❦ ✧</div>
+
+        <h1 class="main-names">
+          Esha <span>&</span> Subhan
+        </h1>
+
+        <p class="opening-subtitle">
+          REQUEST THE PLEASURE OF YOUR COMPANY
+        </p>
+
+        <p class="wedding-date">25 · 12 · 2026</p>
+
+        <button class="gold-button" onclick="openInvitation()">
+          OPEN INVITATION
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 2: FAMILY INVITATION -->
+    <section class="page family-invitation" id="familyInvitation">
+
+      <div class="family-invitation-content">
+
+        <p class="family-eyebrow">
+          WITH THE BLESSINGS OF OUR FAMILIES
+        </p>
+
+        <h1>Esha Jawaid</h1>
+
+        <p class="family-and">&</p>
+
+        <h1>Subhan Butt</h1>
+
+        <div class="family-divider">✦ ❦ ✦</div>
+
+        <p class="family-message">
+          REQUEST THE PLEASURE OF YOUR COMPANY
+          <br>
+          AT THE CELEBRATION OF THEIR WEDDING
+        </p>
+
+        <div class="family-flourish">❧</div>
+
+        <p class="family-date">DECEMBER 2026</p>
+
+        <p class="family-location">LAHORE, PAKISTAN</p>
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 3: COUNTDOWN -->
+    <section class="page countdown-page" id="countdown">
+
+      <div class="floral floral-top"></div>
+
+      <div class="section-content">
+
+        <p class="eyebrow">A CELEBRATION OF LOVE</p>
+
+        <h2>Counting Down to Forever</h2>
+
+        <div class="ornament">✧ ❦ ✧</div>
+
+        <div class="countdown" id="countdownTimer">
+
+          <div>
+            <span id="days">00</span>
+            <small>DAYS</small>
+          </div>
+
+          <div>
+            <span id="hours">00</span>
+            <small>HOURS</small>
+          </div>
+
+          <div>
+            <span id="minutes">00</span>
+            <small>MINUTES</small>
+          </div>
+
+          <div>
+            <span id="seconds">00</span>
+            <small>SECONDS</small>
+          </div>
+
+        </div>
+
+        <p class="gold-text">Until we celebrate together</p>
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 4: MEHNDI -->
+    <section class="page mehndi" id="mehndi">
+
+      <div class="event-content">
+
+        <p class="eyebrow">THE FIRST CELEBRATION</p>
+
+        <h2>Mehndi</h2>
+
+        <p class="gold-text">An evening of colour & joy</p>
+
+        <div class="event-divider">━━━━━━━━━━━━</div>
+
+        <p class="event-date">FRIDAY</p>
+
+        <p class="event-date">25 DECEMBER 2026</p>
+
+        <p class="event-time">6:00 PM</p>
+
+        <h3>Spring Marquee</h3>
+
+        <p class="venue">Lahore, Pakistan</p>
+
+        <a class="gold-button"
+           target="_blank"
+           rel="noopener noreferrer"
+           href="https://www.google.com/maps/search/?api=1&query=Spring+Marquee+Lahore">
+          VIEW LOCATION ↗
+        </a>
+
+        <img class="invitation-card"
+             src="images/mehndi.jpeg"
+             alt="Mehndi invitation">
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 5: NIKKAH -->
+    <section class="page nikkah" id="nikkah">
+
+      <div class="event-content">
+
+        <p class="eyebrow">THE WEDDING CEREMONY</p>
+
+        <h2>Nikkah</h2>
+
+        <p class="gold-text">A promise of forever</p>
+
+        <div class="event-divider">━━━━━━━━━━━━</div>
+
+        <p class="event-date">SUNDAY</p>
+
+        <p class="event-date">27 DECEMBER 2026</p>
+
+        <p class="event-time">12:00 PM</p>
+
+        <h3>Ritz Marquee</h3>
+
+        <p class="venue">Lahore, Pakistan</p>
+
+        <a class="gold-button"
+           target="_blank"
+           rel="noopener noreferrer"
+           href="https://www.google.com/maps/search/?api=1&query=Ritz+Marquee+Lahore">
+          VIEW LOCATION ↗
+        </a>
+
+        <img class="invitation-card"
+             src="images/nikkah.jpeg"
+             alt="Nikkah invitation">
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 6: AWAITING EYES -->
+    <section class="page awaiting" id="awaiting">
+
+      <div class="section-content">
+
+        <p class="eyebrow">WITH LOVE</p>
+
+        <h2>Awaiting Eyes</h2>
+
+        <div class="ornament">✧ ❦ ✧</div>
+
+        <p class="awaiting-text">
+          All Sisters, Cousins and Friends
+        </p>
+
+        <p class="gold-text">
+          Your presence will make our day complete.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 7: RSVP -->
+    <section class="page rsvp" id="rsvp">
+
+      <div class="section-content">
+
+        <p class="eyebrow">KINDLY RESPOND</p>
+
+        <h2>RSVP</h2>
+
+        <div class="ornament">✧ ❦ ✧</div>
+
+        <p class="rsvp-intro">
+          We would be delighted to know if you can join us.
+        </p>
+
+        <div class="rsvp-list">
+
+          <p>Mr. and Mrs. Sohail Butt</p>
+          <p>Mr. and Mrs. Uzair Butt</p>
+          <p>Mr. and Mrs. Shoaib Butt</p>
+          <p>Mr. and Mrs. Salman Butt</p>
+          <p>Mr. and Mrs. Kamran Butt</p>
+          <p>Mr. and Mrs. Mohsin Butt</p>
+          <p>Mr. and Mrs. Bilal Butt</p>
+          <p>Mr. and Mrs. Ahsan Butt</p>
+          <p>Mr. and Mrs. Babar Butt</p>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 8: LOOKING FORWARD -->
+    <section class="page looking-forward" id="lookingForward">
+
+      <div class="section-content">
+
+        <p class="eyebrow">A NOTE FROM OUR HEARTS</p>
+
+        <h2>Looking Forward</h2>
+
+        <div class="ornament">✧ ❦ ✧</div>
+
+        <p class="message">
+          With love and warm wishes, we eagerly await the pleasure
+          of celebrating this beautiful occasion with you.
+        </p>
+
+        <div class="signatures">
+
+          <p>Azaan Butt</p>
+          <p>Haseeb Butt</p>
+          <p>Zohaib Butt</p>
+          <p>Yousaf Butt</p>
+          <p>Rehman Butt</p>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 9: PRESENCE REPLY -->
+    <section class="page presence-reply-slide" id="presenceReply">
+
+      <div class="presence-reply-content">
+
+        <p class="presence-eyebrow">KINDLY REPLY</p>
+
+        <h2>Presence Reply</h2>
+
+        <div class="presence-divider">✦ ❦ ✦</div>
+
+        <p class="presence-message">
+          Kindly confirm your presence with us.
+        </p>
+
+        <div class="presence-numbers">
+
+          <a href="https://wa.me/923215829533"
+             target="_blank"
+             rel="noopener noreferrer">
+            +92 321 5829533
+          </a>
+
+          <a href="https://wa.me/923390112522"
+             target="_blank"
+             rel="noopener noreferrer">
+            +92 339 0112522
+          </a>
+
+        </div>
+
+        <p class="presence-footer">
+          WE LOOK FORWARD TO CELEBRATING WITH YOU
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- SLIDE 10: FINAL PAGE -->
+    <section class="page final-page" id="finalPage">
+
+      <div class="floral floral-top"></div>
+
+      <div class="section-content">
+
+        <div class="ornament">✧ ❦ ✧</div>
+
+        <h2>
+          Hope You Can<br>Join Us
+        </h2>
+
+        <p class="main-names">
+          Esha <span>&</span> Subhan
+        </p>
+
+        <p class="wedding-date">25 · 12 · 2026</p>
+
+        <div class="ornament">✧ ❦ ✧</div>
+
+        <p class="eyebrow">WITH LOVE AND GRATITUDE</p>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- SLIDE NAVIGATION -->
+  <nav class="page-navigation">
+
+    <button onclick="previousPage()">
+      ← PREVIOUS
+    </button>
+
+    <span id="pageNumber">1 / 10</span>
+
+    <button onclick="nextPage()">
+      NEXT →
+    </button>
+
+  </nav>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

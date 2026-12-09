@@ -1,0 +1,755 @@
+
+:root {
+  --navy: #172b49;
+  --deep-navy: #0d1b30;
+  --gold: #b99a60;
+  --light-gold: #dfc99b;
+  --cream: #f8f6ef;
+  --dark-text: #243653;
+  --burgundy: #702638;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--cream);
+  color: var(--dark-text);
+  font-family: "Playfair Display", serif;
+  overflow-x: hidden;
+}
+
+/* FIREWORKS */
+
+#fireworks {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+}
+
+/* ALL SLIDES */
+
+.page {
+  display: none;
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 90px 25px 110px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--cream);
+  background-image: url("images/icy-white-navy-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 12px solid var(--navy);
+  outline: 1px solid var(--gold);
+  outline-offset: -21px;
+}
+
+.page.active {
+  display: flex;
+  animation: reveal 0.7s ease;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* OPENING AND FINAL BACKGROUNDS */
+
+.opening,
+.final-page {
+  background-color: var(--cream);
+  background-image: url("images/icy-white-navy-background.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* SHARED CONTENT */
+
+.opening-content,
+.section-content,
+.event-content,
+.family-invitation-content,
+.presence-reply-content {
+  width: min(850px, 100%);
+  position: relative;
+  z-index: 2;
+  margin: auto;
+}
+
+/* TYPOGRAPHY */
+
+.eyebrow {
+  color: var(--navy);
+  font-family: "Cinzel", serif;
+  font-size: 11px;
+  letter-spacing: 5px;
+  line-height: 2;
+}
+
+.main-names {
+  font-family: "Great Vibes", cursive;
+  color: var(--navy);
+  font-size: clamp(55px, 10vw, 105px);
+  font-weight: 400;
+  margin: 25px 0;
+  text-shadow: 0 0 15px #172b4920;
+}
+
+.main-names span {
+  color: var(--gold);
+  font-size: 0.65em;
+}
+
+.opening-subtitle {
+  color: var(--dark-text);
+  font-family: "Cinzel", serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.wedding-date {
+  color: var(--navy);
+  letter-spacing: 6px;
+  font-family: "Cinzel", serif;
+  margin: 25px 0 35px;
+}
+
+.ornament {
+  color: var(--gold);
+  font-size: 27px;
+  margin: 22px 0;
+  letter-spacing: 8px;
+}
+
+h2 {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(55px, 9vw, 90px);
+  font-weight: 400;
+  color: var(--navy);
+  margin: 15px 0;
+  text-shadow: 0 0 15px #172b4915;
+}
+
+.gold-text {
+  color: var(--navy);
+  font-style: italic;
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+/* BUTTONS */
+
+.gold-button {
+  display: inline-block;
+  background: linear-gradient(
+    135deg,
+    #eadbb8,
+    #b99a60,
+    #eadbb8
+  );
+  color: var(--deep-navy);
+  text-decoration: none;
+  border: 1px solid var(--gold);
+  padding: 15px 32px;
+  font-family: "Cinzel", serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gold-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px #b99a6066;
+}
+
+/* SLIDE 1: OPENING */
+
+.opening-content {
+  max-width: 850px;
+}
+
+/* SLIDE 2: FAMILY INVITATION */
+
+.family-invitation {
+  background: #f8f5ed;
+  color: var(--burgundy);
+}
+
+.family-invitation-content {
+  max-width: 750px;
+  padding: 35px 20px;
+}
+
+.family-eyebrow {
+  font-family: "Cinzel", serif;
+  font-size: 13px;
+  letter-spacing: 4px;
+  line-height: 1.8;
+  color: #9b7844;
+  margin-bottom: 35px;
+}
+
+.family-invitation h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(48px, 7vw, 78px);
+  font-weight: 400;
+  margin: 10px 0;
+  color: var(--burgundy);
+}
+
+.family-and {
+  font-family: "Great Vibes", cursive;
+  font-size: 36px;
+  color: #b08b50;
+  margin: 5px 0;
+}
+
+.family-divider {
+  font-size: 30px;
+  color: #b08b50;
+  margin: 30px 0;
+}
+
+.family-message {
+  font-family: "Cinzel", serif;
+  font-size: 13px;
+  line-height: 2.2;
+  letter-spacing: 2px;
+  color: #6f2435;
+}
+
+.family-flourish {
+  font-size: 42px;
+  color: #b08b50;
+  margin: 25px 0;
+}
+
+.family-date {
+  font-family: "Cinzel", serif;
+  font-size: 16px;
+  letter-spacing: 4px;
+  color: var(--burgundy);
+  margin: 12px 0;
+}
+
+.family-location {
+  font-family: "Cinzel", serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #9b7844;
+  margin-top: 10px;
+}
+
+/* SLIDE 3: COUNTDOWN */
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 40px auto;
+}
+
+.countdown div {
+  border: 1px solid var(--gold);
+  padding: 22px 15px;
+  min-width: 105px;
+  background: #fffefa;
+}
+
+.countdown span {
+  display: block;
+  font-family: "Cinzel", serif;
+  color: var(--navy);
+  font-size: 34px;
+}
+
+.countdown small {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* SHARED EVENT DETAILS */
+
+.event-content {
+  width: min(650px, 100%);
+}
+
+.event-divider {
+  color: #e4c995;
+  margin: 30px auto;
+  letter-spacing: 4px;
+}
+
+.event-date {
+  font-family: "Cinzel", serif;
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin: 20px 0;
+}
+
+.event-time {
+  font-family: "Cinzel", serif;
+  font-size: 29px;
+  margin: 18px 0;
+}
+
+.venue {
+  font-size: 21px;
+  font-style: italic;
+  margin: 15px 0;
+}
+
+/* SLIDE 4: MEHNDI */
+
+.page.mehndi {
+  background-color: #783b20;
+  background-image:
+    radial-gradient(circle at 20% 30%, #d6b47766 2px, transparent 4px),
+    radial-gradient(circle at 75% 55%, #d6b47755 2px, transparent 4px),
+    radial-gradient(circle at 45% 80%, #d6b47766 2px, transparent 4px);
+  background-size: 110px 130px, 150px 160px, 130px 150px;
+  border-color: #783b20;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.page.mehndi .eyebrow,
+.page.mehndi h2,
+.page.mehndi .gold-text,
+.page.mehndi .event-date,
+.page.mehndi .event-time,
+.page.mehndi h3,
+.page.mehndi .venue {
+  color: #f5e6c5;
+}
+
+.page.mehndi h2 {
+  text-shadow: none;
+}
+
+.page.mehndi h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin-top: 25px;
+}
+
+.page.mehndi .invitation-card {
+  display: block;
+  width: 90%;
+  max-width: 550px;
+  height: auto;
+  margin: 45px auto 10px;
+  object-fit: contain;
+}
+
+/* SLIDE 5: NIKKAH */
+
+.page.nikkah {
+  background-color: #40543c;
+  background-image:
+    radial-gradient(circle at 20% 30%, #d6c38b66 2px, transparent 4px),
+    radial-gradient(circle at 75% 55%, #d6c38b55 2px, transparent 4px),
+    radial-gradient(circle at 45% 80%, #d6c38b66 2px, transparent 4px);
+  background-size: 110px 130px, 150px 160px, 130px 150px;
+  border-color: #40543c;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.page.nikkah .eyebrow,
+.page.nikkah h2,
+.page.nikkah .gold-text,
+.page.nikkah .event-date,
+.page.nikkah .event-time,
+.page.nikkah h3,
+.page.nikkah .venue {
+  color: #f5e6c5;
+}
+
+.page.nikkah h2 {
+  text-shadow: none;
+}
+
+.page.nikkah h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin-top: 25px;
+}
+
+.page.nikkah .invitation-card {
+  display: block;
+  width: 90%;
+  max-width: 550px;
+  height: auto;
+  margin: 45px auto 10px;
+  object-fit: contain;
+}
+
+/* SLIDES 6: AWAITING EYES */
+
+.awaiting {
+  background-color: var(--cream);
+}
+
+.awaiting-text {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(35px, 7vw, 65px);
+  color: var(--navy);
+  margin: 35px 0;
+}
+
+/* SLIDE 7: RSVP */
+
+.rsvp {
+  background-color: var(--cream);
+}
+
+.rsvp-intro {
+  max-width: 550px;
+  font-size: 17px;
+  line-height: 2;
+  color: var(--dark-text);
+  margin: 20px auto;
+}
+
+.rsvp-list {
+  max-width: 540px;
+  margin: 25px auto;
+  padding: 10px 20px;
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+}
+
+.rsvp-list p {
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  color: var(--navy);
+  padding: 9px 5px;
+  line-height: 1.7;
+  border-bottom: 1px solid #b99a6033;
+  margin: 12px 0;
+}
+
+.rsvp-list p:last-child {
+  border-bottom: none;
+}
+
+/* SLIDE 8: LOOKING FORWARD */
+
+.looking-forward {
+  background-color: var(--cream);
+}
+
+.message {
+  max-width: 620px;
+  margin: 30px auto;
+  font-size: 19px;
+  line-height: 2;
+  color: var(--dark-text);
+  font-style: italic;
+}
+
+.signatures {
+  color: var(--navy);
+  font-family: "Great Vibes", cursive;
+  font-size: 36px;
+  line-height: 1.7;
+  margin-top: 30px;
+}
+
+.signatures p {
+  margin: 12px 0;
+}
+
+/* SLIDE 9: PRESENCE REPLY */
+
+.presence-reply-slide {
+  background: #f8f5ed;
+  color: var(--burgundy);
+}
+
+.presence-reply-content {
+  width: 90%;
+  max-width: 700px;
+  padding: 35px 20px;
+}
+
+.presence-eyebrow {
+  font-family: "Cinzel", serif;
+  color: #a17c46;
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.presence-reply-content h2 {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: clamp(42px, 8vw, 68px);
+  font-weight: 400;
+  color: var(--burgundy);
+  margin: 25px 0;
+  text-shadow: none;
+}
+
+.presence-divider {
+  color: #b08b50;
+  font-size: 30px;
+  margin: 25px 0;
+}
+
+.presence-message {
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  color: var(--burgundy);
+  margin: 10px 0 35px;
+}
+
+.presence-numbers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.presence-numbers a {
+  display: inline-block;
+  min-width: 260px;
+  padding: 16px 28px;
+  text-align: center;
+  text-decoration: none;
+  background: linear-gradient(135deg, #eadbb8, #b99a60);
+  color: #351c1b;
+  border: 1px solid #b08b50;
+  font-family: "Cinzel", serif;
+  font-size: 15px;
+  letter-spacing: 1px;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.presence-numbers a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 18px #00000020;
+}
+
+.presence-footer {
+  font-family: "Cinzel", serif;
+  color: #a17c46;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 40px;
+}
+
+/* SLIDE 10: FINAL PAGE */
+
+.final-page h2 {
+  font-size: clamp(65px, 11vw, 110px);
+  line-height: 1.1;
+}
+
+/* FLORAL DECORATION */
+
+.floral {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.floral-top {
+  top: 0;
+  left: 0;
+}
+
+.floral-bottom {
+  bottom: 0;
+  right: 0;
+}
+
+/* MUSIC BUTTON */
+
+.music-button {
+  position: fixed;
+  top: 20px;
+  right: 25px;
+  z-index: 30;
+  background: var(--navy);
+  border: 1px solid var(--gold);
+  color: var(--cream);
+  padding: 10px 18px;
+  cursor: pointer;
+  font-family: "Cinzel", serif;
+  font-size: 11px;
+}
+
+/* SLIDE NAVIGATION */
+
+.page-navigation {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background: #172b49ee;
+  border-top: 1px solid var(--gold);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  z-index: 25;
+  font-family: "Cinzel", serif;
+  font-size: 11px;
+  color: var(--cream);
+}
+
+.page-navigation button {
+  border: none;
+  background: transparent;
+  color: var(--cream);
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: 1px;
+  padding: 8px;
+}
+
+.page-navigation button:hover {
+  color: var(--light-gold);
+}
+
+#pageNumber {
+  min-width: 50px;
+  text-align: center;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+  .page {
+    border-width: 7px;
+    outline-offset: -13px;
+    padding: 75px 20px 100px;
+  }
+
+  .eyebrow {
+    letter-spacing: 3px;
+    font-size: 9px;
+  }
+
+  .countdown {
+    gap: 9px;
+  }
+
+  .countdown div {
+    min-width: 70px;
+    padding: 15px 8px;
+  }
+
+  .countdown span {
+    font-size: 25px;
+  }
+
+  .floral {
+    width: 180px;
+    height: 180px;
+  }
+
+  .page-navigation {
+    gap: 15px;
+    padding: 12px 8px;
+  }
+
+  .page-navigation button {
+    font-size: 10px;
+  }
+
+  .rsvp-list {
+    padding: 8px 10px;
+  }
+
+  .rsvp-list p {
+    font-size: 14px;
+  }
+
+  .message {
+    font-size: 16px;
+  }
+
+  .family-eyebrow,
+  .presence-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .family-message {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .presence-message {
+    font-size: 16px;
+  }
+
+  .presence-numbers a {
+    width: 100%;
+    max-width: 280px;
+    min-width: 0;
+  }
+
+  .page.mehndi,
+  .page.nikkah {
+    padding: 65px 20px 100px;
+  }
+
+  .page.mehndi .invitation-card,
+  .page.nikkah .invitation-card {
+    width: 95%;
+    max-width: 350px;
+    margin-top: 35px;
+  }
+
+  .page.mehndi h3,
+  .page.nikkah h3 {
+    font-size: 26px;
+  }
+
+  .music-button {
+    top: 12px;
+    right: 12px;
+    padding: 8px 12px;
+  }
+}
